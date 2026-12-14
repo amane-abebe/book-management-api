@@ -1,0 +1,5 @@
+[
+  { "id": 1, "title": "Oromay", "author": "Bealu Girma", "genre": "Fiction" },
+  { "id": 2, "title": "Fikir Eske Mekabir", "author": "Haddis Alemayehu", "genre": "Fiction" },
+  { "id": 3, "title": "Sapiens", "author": "Yuval Noah Harari", "genre": "History" }
+]
